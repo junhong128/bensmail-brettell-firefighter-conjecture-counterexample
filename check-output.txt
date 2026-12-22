@@ -1,0 +1,2 @@
+K14,14 10
+All eligible cases through f=44 passed
