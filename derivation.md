@@ -2,7 +2,7 @@
 
 I found a candidate counterexample to Julien Bensmail and Nick Brettell’s Conjecture 3.11 in [*Orienting edges to fight fire in graphs*, arXiv:1506.07338v1, §3.3, p.13](https://arxiv.org/pdf/1506.07338v1#page=13). With four firefighters per round on $K_{14,14}$, the conjecture predicts 11 burnt vertices. **A single fixed orientation permits a defense with 10 burnt vertices for every ignition.** The construction also gives an unbounded gap in a family of larger instances.
 
-The mathematical argument, the match to the published statement, and novelty each need separate review. The precise target here is the [24 June 2015 preprint](https://arxiv.org/abs/1506.07338). Its authors published the same title in *Australasian Journal of Combinatorics* **71**(1) (2018), 12–42. I could verify that publication and subsequent citations, but could not read the journal PDF to check the final wording or numbering.
+The [published version, Australasian Journal of Combinatorics 71(1) (2018), 12–42](https://ajc.maths.uq.edu.au/pdf/71/ajc_v71_p012.pdf#page=15) gives the same Conjecture 3.11, with the same strict hypothesis and predicted equality, on the fifteenth page of the PDF. Priority and the proposed proof remain subject to independent review.
 
 ## Statement and game
 

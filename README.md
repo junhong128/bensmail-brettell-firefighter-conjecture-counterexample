@@ -4,7 +4,7 @@
 
 One fixed orientation of the complete bipartite graph with two parts of size 14 allows four firefighters to limit the total burnt to **10** from every starting vertex. The prediction is 11.
 
-The target is [Conjecture 3.11 of the 2015 manuscript](https://arxiv.org/pdf/1506.07338v1#page=13). The proof includes an unbounded gap. The wording in the final journal version needs confirmation.
+[Conjecture 3.11 in the published paper](https://ajc.maths.uq.edu.au/pdf/71/ajc_v71_p012.pdf#page=15) gives the same prediction as the [2015 manuscript](https://arxiv.org/pdf/1506.07338v1#page=13). The proof includes a family with unbounded gap.
 
 [Read the argument](derivation.md) · [Verification program](check.py) · [Recorded output](check-output.txt)
 
